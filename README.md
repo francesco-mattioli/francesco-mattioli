@@ -20,7 +20,8 @@
 ![TensorFlow](https://img.shields.io/badge/tensorflow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
 [![PyTorch](https://img.shields.io/badge/pytorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![PyTorch Forecasting](https://img.shields.io/badge/pytorch_forecasting-%23018E42.svg?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch-forecasting.readthedocs.io/en/latest/)
-
+[![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4?style=for-the-badge)](https://learn.microsoft.com/azure/devops/)
+[![Azure ML Workspace](https://img.shields.io/badge/Azure%20ML%20Workspace-0078D4?style=for-the-badge)](https://learn.microsoft.com/azure/machine-learning/concept-workspace)
 
 
 
