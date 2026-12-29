@@ -1,7 +1,8 @@
 ### Hi, I'm Francesco
 
-- 👨🏻‍💻 Working as Business Intelligence Engineer @Amazon
-- 📚 Actively enrolled in a double degree Master's program, combining Computer Science Engineering with a specialization in Data Science at Polimi🇮🇹 and UPM🇪🇸 (EIT Digital)
+- 👨🏻‍💻 Working as Data Scientist / Machine Learning Engineer @Bip
+- 👨🏻‍💻 Worked as Business Intelligence Engineer @Amazon
+- 📚 Double MSc in Computer Science & Engineering (Data Science), PoliMi 🇮🇹 & UPM 🇪🇸, EIT Digital
 - 💬 Ask me anything!
 - 📫 How to reach me: mattiolifrancesco.fm@gmail.com
 
